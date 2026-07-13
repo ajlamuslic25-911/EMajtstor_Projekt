@@ -1,0 +1,565 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\EMajstorAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\data\\usluga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\data\\usluga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\data\\termin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\data\\termin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\data\\rezervacija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\data\\rezervacija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\data\\recenzija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\data\\recenzija.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\data\\majstor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\data\\majstor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\data\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\data\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\data\\emajstordbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\data\\emajstordbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\controllers\\uslugecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\controllers\\uslugecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\controllers\\terminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\controllers\\terminicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\controllers\\rezervacijecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\controllers\\rezervacijecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\controllers\\recenzijecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\controllers\\recenzijecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\controllers\\majstoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\controllers\\majstoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\controllers\\korisnicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\controllers\\korisnicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\emajstordbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\emajstordbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260607110304_dodajulogumajstorima.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260607110304_dodajulogumajstorima.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260607110018_dodajtelefoniuloguukorisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260607110018_dodajtelefoniuloguukorisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260606120854_dodajtermine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260606120854_dodajtermine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260606103758_povezirecenzijusakorisnikom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260606103758_povezirecenzijusakorisnikom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605155443_dodajrezervacije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605155443_dodajrezervacije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605154055_dodajtelefonmajstoru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605154055_dodajtelefonmajstoru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605152415_unikatniemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605152415_unikatniemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605150812_povezirecenzijuimajstora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605150812_povezirecenzijuimajstora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605150111_dodajrecenzije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605150111_dodajrecenzije.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605143800_dodajpoljamajstor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605143800_dodajpoljamajstor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605143141_dodajpoljaukorisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605143141_dodajpoljaukorisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605140006_fixcijena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605140006_fixcijena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605135823_dodajostaletabele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605135823_dodajostaletabele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|c:\\users\\user\\desktop\\emajstorapi\\emajstorapi\\migrations\\20260605135206_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF68563-4B93-9878-2E11-FEBA27EE5D7F}|EMajstorAPI\\EMajstorAPI.csproj|solutionrelative:emajstorapi\\migrations\\20260605135206_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 213,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Korisnik.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Korisnik.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Data\\Korisnik.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Korisnik.cs",
+              "RelativeToolTip": "EMajstorAPI\\Data\\Korisnik.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:50:45.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Majstor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Majstor.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Data\\Majstor.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Majstor.cs",
+              "RelativeToolTip": "EMajstorAPI\\Data\\Majstor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:56:31.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Recenzija.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Recenzija.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Data\\Recenzija.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Recenzija.cs",
+              "RelativeToolTip": "EMajstorAPI\\Data\\Recenzija.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:59:34.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rezervacija.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Rezervacija.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Data\\Rezervacija.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Rezervacija.cs",
+              "RelativeToolTip": "EMajstorAPI\\Data\\Rezervacija.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:57:24.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Termin.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Termin.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Data\\Termin.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Termin.cs",
+              "RelativeToolTip": "EMajstorAPI\\Data\\Termin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T12:03:54.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usluga.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Usluga.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Data\\Usluga.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\Usluga.cs",
+              "RelativeToolTip": "EMajstorAPI\\Data\\Usluga.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:56:57.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EMajstorAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\appsettings.Development.json",
+              "RelativeToolTip": "EMajstorAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-08T23:18:26.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Program.cs",
+              "RelativeToolTip": "EMajstorAPI\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:45:26.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "EMajstorAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T11:32:35.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EMajstorDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\EMajstorDbContext.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Data\\EMajstorDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Data\\EMajstorDbContext.cs",
+              "RelativeToolTip": "EMajstorAPI\\Data\\EMajstorDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:45:06.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "EMajstorAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:21:21.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UslugeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\UslugeController.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Controllers\\UslugeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\UslugeController.cs",
+              "RelativeToolTip": "EMajstorAPI\\Controllers\\UslugeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:08:52.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TerminiController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\TerminiController.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Controllers\\TerminiController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\TerminiController.cs",
+              "RelativeToolTip": "EMajstorAPI\\Controllers\\TerminiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T12:01:43.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RezervacijeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\RezervacijeController.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Controllers\\RezervacijeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\RezervacijeController.cs",
+              "RelativeToolTip": "EMajstorAPI\\Controllers\\RezervacijeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:09:23.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RecenzijeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\RecenzijeController.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Controllers\\RecenzijeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\RecenzijeController.cs",
+              "RelativeToolTip": "EMajstorAPI\\Controllers\\RecenzijeController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:02:32.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MajstoriController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\MajstoriController.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Controllers\\MajstoriController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\MajstoriController.cs",
+              "RelativeToolTip": "EMajstorAPI\\Controllers\\MajstoriController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAAAHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:07:41.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "KorisniciController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\KorisniciController.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Controllers\\KorisniciController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Controllers\\KorisniciController.cs",
+              "RelativeToolTip": "EMajstorAPI\\Controllers\\KorisniciController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:06:41.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EMajstorAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\appsettings.json",
+              "RelativeToolTip": "EMajstorAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-05T13:45:59.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EMajstorAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-09T11:33:59.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EMajstorDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\EMajstorDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\EMajstorDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\EMajstorDbContextModelSnapshot.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\EMajstorDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAiwAUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T11:32:08.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260607110304_DodajUloguMajstorima.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260607110304_DodajUloguMajstorima.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260607110304_DodajUloguMajstorima.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260607110304_DodajUloguMajstorima.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260607110304_DodajUloguMajstorima.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:03:04.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260607110018_DodajTelefonIUloguUKorisnik.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260607110018_DodajTelefonIUloguUKorisnik.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260607110018_DodajTelefonIUloguUKorisnik.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260607110018_DodajTelefonIUloguUKorisnik.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260607110018_DodajTelefonIUloguUKorisnik.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T11:00:19.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260606120854_DodajTermine.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260606120854_DodajTermine.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260606120854_DodajTermine.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260606120854_DodajTermine.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260606120854_DodajTermine.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T12:08:54.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260606103758_PoveziRecenzijuSaKorisnikom.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260606103758_PoveziRecenzijuSaKorisnikom.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260606103758_PoveziRecenzijuSaKorisnikom.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260606103758_PoveziRecenzijuSaKorisnikom.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260606103758_PoveziRecenzijuSaKorisnikom.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T10:37:58.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260605155443_DodajRezervacije.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605155443_DodajRezervacije.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605155443_DodajRezervacije.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605155443_DodajRezervacije.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605155443_DodajRezervacije.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAiwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:54:43.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260605154055_DodajTelefonMajstoru.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605154055_DodajTelefonMajstoru.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605154055_DodajTelefonMajstoru.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605154055_DodajTelefonMajstoru.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605154055_DodajTelefonMajstoru.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:40:55.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260605152415_UnikatniEmail.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605152415_UnikatniEmail.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605152415_UnikatniEmail.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605152415_UnikatniEmail.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605152415_UnikatniEmail.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:24:15.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260605150812_PoveziRecenzijuIMajstora.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605150812_PoveziRecenzijuIMajstora.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605150812_PoveziRecenzijuIMajstora.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605150812_PoveziRecenzijuIMajstora.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605150812_PoveziRecenzijuIMajstora.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:08:13.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260605150111_DodajRecenzije.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605150111_DodajRecenzije.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605150111_DodajRecenzije.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605150111_DodajRecenzije.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605150111_DodajRecenzije.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:01:11.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260605143800_DodajPoljaMajstor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605143800_DodajPoljaMajstor.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605143800_DodajPoljaMajstor.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605143800_DodajPoljaMajstor.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605143800_DodajPoljaMajstor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:38:01.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260605143141_DodajPoljaUKorisnik.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605143141_DodajPoljaUKorisnik.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605143141_DodajPoljaUKorisnik.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605143141_DodajPoljaUKorisnik.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605143141_DodajPoljaUKorisnik.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:31:41.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260605140006_FixCijena.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605140006_FixCijena.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605140006_FixCijena.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605140006_FixCijena.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605140006_FixCijena.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:00:06.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20260605135823_DodajOstaleTabele.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605135823_DodajOstaleTabele.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605135823_DodajOstaleTabele.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605135823_DodajOstaleTabele.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605135823_DodajOstaleTabele.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:58:24.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260605135206_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605135206_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EMajstorAPI\\Migrations\\20260605135206_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\EMajstorAPI\\EMajstorAPI\\Migrations\\20260605135206_InitialCreate.cs",
+              "RelativeToolTip": "EMajstorAPI\\Migrations\\20260605135206_InitialCreate.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T13:52:06.953Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

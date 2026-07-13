@@ -1,0 +1,6 @@
+@EMajstorAPI_HostAddress = http://localhost:5209
+
+GET {{EMajstorAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
